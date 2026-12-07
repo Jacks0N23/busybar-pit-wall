@@ -1,0 +1,6 @@
+circuit_key,circuit_short_name,country_code,country_key,country_name,date_end,date_start,gmt_offset,is_cancelled,location,meeting_key,session_key,session_name,session_type,year
+63,Sakhir,BRN,36,Bahrain,2027-03-12 09:00:00+00:00,2027-03-12 08:00:00+00:00,04:00:00,False,Bahrain,1310,92713101,Practice 1,Practice,2027
+63,Sakhir,BRN,36,Bahrain,2027-03-12 12:00:00+00:00,2027-03-12 11:00:00+00:00,04:00:00,False,Bahrain,1310,92713102,Sprint Qualifying,Qualifying,2027
+63,Sakhir,BRN,36,Bahrain,2027-03-13 09:00:00+00:00,2027-03-13 08:00:00+00:00,04:00:00,False,Bahrain,1310,92713103,Sprint,Race,2027
+63,Sakhir,BRN,36,Bahrain,2027-03-13 12:00:00+00:00,2027-03-13 11:00:00+00:00,04:00:00,False,Bahrain,1310,92713104,Qualifying,Qualifying,2027
+63,Sakhir,BRN,36,Bahrain,2027-03-14 13:00:00+00:00,2027-03-14 11:00:00+00:00,04:00:00,False,Bahrain,1310,92713105,Race,Race,2027

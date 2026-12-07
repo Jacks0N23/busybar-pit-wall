@@ -1,0 +1,23 @@
+dnf,dns,driver_number,dsq,duration,gap_to_leader,meeting_key,number_of_laps,points,position,session_key
+False,False,3,False,5256.635,0,1302,58,25.0,1,11436
+False,False,81,False,5258.307,1.672,1302,58,18.0,2,11436
+False,False,12,False,5258.95,2.315,1302,58,15.0,3,11436
+False,False,63,False,5266.168,9.533,1302,58,12.0,4,11436
+False,False,1,False,5270.425,13.79,1302,58,10.0,5,11436
+False,False,44,False,5272.437,15.802,1302,58,8.0,6,11436
+False,False,16,False,5273.685,17.05,1302,58,6.0,7,11436
+False,False,6,False,5280.407,23.772,1302,58,4.0,8,11436
+False,False,10,False,5331.078,74.443,1302,58,2.0,9,11436
+False,False,87,False,5339.809,83.174,1302,58,1.0,10,11436
+False,False,43,False,5342.001,85.366,1302,58,0.0,11,11436
+False,False,27,False,5342.945,86.31,1302,58,0.0,12,11436
+False,False,30,False,5343.487,86.852,1302,58,0.0,13,11436
+False,False,55,False,,+1 LAP,1302,57,0.0,14,11436
+False,False,51,False,,+1 LAP,1302,57,0.0,15,11436
+False,False,14,False,,+1 LAP,1302,57,0.0,16,11436
+False,False,23,False,,+1 LAP,1302,57,0.0,17,11436
+False,False,18,False,,+1 LAP,1302,57,0.0,18,11436
+False,False,11,False,,+2 LAPS,1302,56,0.0,19,11436
+True,False,5,False,,,1302,36,0.0,,11436
+True,False,77,False,,,1302,23,0.0,,11436
+True,False,41,False,,,1302,0,0.0,,11436

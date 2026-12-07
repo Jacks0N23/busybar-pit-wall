@@ -1,0 +1,30 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "favourite": {
+      "type": "string",
+      "label": "Favourite driver or team",
+      "description": "A driver code (NOR), a family name (Leclerc) or a team (McLaren). Highlighted with a star in the standings and results. Leave empty for none.",
+      "default": "",
+      "max_length": 20
+    },
+    "hour24": {
+      "type": "boolean",
+      "label": "24-hour clock",
+      "description": "Session times are shown in the bar's own time zone.",
+      "default": true
+    },
+    "alerts": {
+      "type": "enum",
+      "label": "Start animation",
+      "description": "Shown on the bar when a session begins while Pit Wall is open.",
+      "default": "race",
+      "options": [
+        { "value": "race", "label": "Race only: five red lights" },
+        { "value": "all", "label": "Every session" },
+        { "value": "off", "label": "Off" }
+      ]
+    }
+  }
+}

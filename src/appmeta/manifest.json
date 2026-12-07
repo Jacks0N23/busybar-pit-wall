@@ -1,0 +1,9 @@
+{
+  "format_version": 1,
+  "id": "io.github.jacks0n23.pitwall",
+  "name": "Pit Wall",
+  "version": "1.0.0",
+  "api_version": "27.14.0",
+  "description": "Formula 1 on your desk: countdown to the next session, standings in team colours and race results.",
+  "author": "Jacks0N23"
+}
