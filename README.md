@@ -73,7 +73,7 @@ npm run build         # dist/io.github.jacks0n23.pitwall.tgz
 - `src/ui.ts`: the two displays' elements, the same ids in every frame so pages change without flicker.
 - `src/main.ts`: loading, timers, buttons. `src/bar.ts`: the bar's API and `fetch`.
 
-Checked in the BUSY Bar Emulator on firmware 1.5.1 and 1.3.1.
+Checked in the BUSY Bar Emulator on firmware 1.5.1 (every screen, the race start, settings, Back) and 1.3.1 (installs, loads the data, draws the countdown). `api_version` is 27.14.0, so it installs from 1.3.1 on.
 
 ## License
 

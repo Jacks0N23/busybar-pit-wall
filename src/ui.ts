@@ -174,7 +174,6 @@ function frontNext(v: View, f: Front): void {
   }
   const p = phase(w, v.now);
   const place = (w.place || w.name).toUpperCase();
-  const race = w.sessions[w.sessions.length - 1];
   if (p.state === "done") {
     const winner = v.results && v.results.key === w.key ? v.results.rows[0] : undefined;
     f.icon = { id: "f_icon", type: "xpmbitmap", data: FLAG_XPM, x: 1, y: 4, align: "top_left" };
@@ -201,7 +200,7 @@ function frontNext(v: View, f: Front): void {
   const lit = s.kind === "RACE" && left <= 5 * 60_000 ? 5 - Math.floor(left / 60_000) : 0;
   smallLights(f, lit, week ? RED_OFF : FAINT);
   f.t1 = text("f_t1", fit(`${SHORT[s.kind]} ${place}`, 14), 16, 0, "tiny", week ? AMBER : DIM);
-  f.t2 = text("f_t2", countdown(left), 16, 5, "bold", s.kind === race.kind ? WHITE : WHITE);
+  f.t2 = text("f_t2", countdown(left), 16, 5, "bold", WHITE);
 }
 
 /** Two rows of a standings or results list: position, coloured code, points or gap on the right. */
